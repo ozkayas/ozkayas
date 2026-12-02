@@ -11,12 +11,12 @@ I build products with AI agents and show how it's done — *engineering with AI,
 ---
 
 #### 🎥 Latest on YouTube (🇹🇷)
-<!-- YOUTUBE:START -->- [Herdr&#39;ın masaüstü uygulaması neden terminal sürümüyle hiç bağlantılı değil?](https://www.youtube.com/shorts/jcNN6_wZnWk)
+<!-- YOUTUBE:START -->
 - [Büyük dil modeli nedir? | Beyaz Yakalının Yapay Zekâ Rehberi #1](https://www.youtube.com/watch?v=Lbor7aUiBJA)
-- [Herdr&#39;a ajanın kaç saniyedir çalıştığını gösteren modu ajana yazdırdım](https://www.youtube.com/shorts/DnXT6_LT2qk)
-- [Açık kaynak yeteneğimi indirin, hata verirse birlikte düzeltelim](https://www.youtube.com/shorts/WuuinjoHaDs)
-- [Aynı MCP sunucusu repomda 6 ayrı dosyada tanımlıymış](https://www.youtube.com/shorts/Kth1KwQhrhs)
-<!-- YOUTUBE:END -->
+- [Herdr'ın masaüstü uygulaması: terminalden farkı ne?](https://www.youtube.com/watch?v=Sfsskk8fdkc)
+- [Reponuzda biriken çöpü bulan açık kaynak bir yetenek](https://www.youtube.com/watch?v=mgpoNecpru0)
+- [UGC reklamla para kazanılır mı? Gerçek rakamlar](https://www.youtube.com/watch?v=BySOzEN0UhU)
+- [Beğendiğin dizaynı markana taşı, kodunu Claude yazsın](https://www.youtube.com/watch?v=c-CMTOiZUFo)<!-- YOUTUBE:END -->
 ➡️ [All videos](https://www.youtube.com/@suat.ozkaya)
 
 #### 🚀 What I'm building
