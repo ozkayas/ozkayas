@@ -4,9 +4,9 @@
 I build products with AI agents and show how it's done — *engineering with AI, not vibe coding.*
 
 [![YouTube](https://img.shields.io/badge/YouTube-12.5K-red?logo=youtube&logoColor=white)](https://www.youtube.com/@suat.ozkaya)
-[![X](https://img.shields.io/badge/X-@suat__tw-black?logo=x)](https://x.com/suat_tw)
+[![X](https://img.shields.io/badge/X-@suatozkaya__dev-black?logo=x)](https://x.com/suatozkaya_dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sozkaya-0A66C2?logo=linkedin)](https://www.linkedin.com/in/sozkaya/)
-[![Website](https://img.shields.io/badge/Web-ozkayas.github.io-0277bd)](https://ozkayas.github.io)
+[![Website](https://img.shields.io/badge/Web-suat.dev-0277bd)](https://suat.dev)
 
 ---
 
