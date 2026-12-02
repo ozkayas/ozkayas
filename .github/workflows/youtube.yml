@@ -12,8 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCU0XSqz_hWLJbmlr7kCmvAg"
+          feed_list: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFU0XSqz_hWLJbmlr7kCmvAg" # long-form only, no Shorts
           comment_tag_name: "YOUTUBE"
           max_post_count: 5
-          template: "- [$title]($url)$newline"
+          template: "$newline- [$title]($url)"
+          disable_html_encoding: true
           commit_message: "Update latest YouTube videos"
