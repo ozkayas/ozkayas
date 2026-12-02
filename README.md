@@ -1,75 +1,56 @@
+### Hi, I'm Suat 👋
 
-🎥 😀 Join 10K+ Subscribers to discuss more on my youtube channel -> https://www.youtube.com/@kodplanet
+**Senior Mobile Engineer → AI engineering creator.**
+I build products with AI agents and show how it's done — *engineering with AI, not vibe coding.*
 
-- Interested in Mobile App Development & Front-End Technologies & AWS Serverless Solutions
-- Writing code in : Flutter, Dart, Python3, React, TypeScript
-- [Medium Profile](https://medium.com/@suatozkaya)
-- [StackOverFlow Profile](https://stackoverflow.com/users/14269222/suat-%c3%96zkaya)
-- Studying DSA & Algorithms on [Leetcode Profile](https://leetcode.com/suatozkaya/)
+[![YouTube](https://img.shields.io/badge/YouTube-12.5K-red?logo=youtube&logoColor=white)](https://www.youtube.com/@suat.ozkaya)
+[![X](https://img.shields.io/badge/X-@suat__tw-black?logo=x)](https://x.com/suat_tw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sozkaya-0A66C2?logo=linkedin)](https://www.linkedin.com/in/sozkaya/)
+[![Website](https://img.shields.io/badge/Web-ozkayas.github.io-0277bd)](https://ozkayas.github.io)
 
-#### Reading/Training Progress:
-  - [Matt Pocock - AI Coding Crash Course](https://www.aihero.dev/)![  ](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) (15.09.2026)
-  - [Microsoft Learn: AI Agents ]([https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/](https://learn.microsoft.com/en-us/shows/ai-agents-for-beginners/what-are-ai-agents))![  ](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) (01.07.2025)
-  - [AWS Solutions Architect](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/)![](https://us-central1-progress-markdown.cloudfunctions.net/progress/80)
-  - [System Design](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✍🏽 (28.12.2024)
-  - [Street Coder](https://www.amazon.com/Street-Coder-rules-break-them/dp/1617298379)![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✍🏽 (15.08.2023)
-  - [Real World Flutter ](https://www.kodeco.com/books/real-world-flutter-by-tutorials)![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) 
-  - [Dynamic Programming for beginners ](https://www.youtube.com/watch?v=oBt53YbR9Kk) ![](https://progress-bar.dev/100)
-  - [Algorithms, Princeton U. Part I](https://www.coursera.org/learn/algorithms-part1) ![](https://progress-bar.dev/100) ✍🏽 (28.12.2022)
-  - [Object Oriented Analysis & Design](https://www.amazon.com.tr/Head-First-Objects-Oriented-Analysis-Design/dp/0596008678) ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✍🏽 (05.10.2022) 
-  - [Head First Design Patterns](https://www.amazon.com.tr/Head-First-Design-Patterns-Object-oriented-dp-149207800X/dp/149207800X) ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✍🏽 (17.07.2022)
-  - [Pragmatic Programmer](https://www.amazon.com.tr/Pragmatic-Programmer-journey-mastery-Anniversary-dp-0135957052/dp/0135957052/) ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) 👉🏽 (22.03.2022)
-  - [Git Apprentice](https://www.raywenderlich.com/books/git-apprentice) | raywenderlich.com ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✍🏽 (18.01.2022)
-  - [Flutter Apprentice](https://www.raywenderlich.com/books/flutter-apprentice) | raywenderlich.com ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) 🤓 (20.12.2021)
-  - [Dart Apprentice](https://www.raywenderlich.com/books/dart-apprentice)  | raywenderlich.com ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) ✌🏼 (01.12.2021)
-  - [CS50: Introduction to Computer Science](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x) | Harvard University ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/100) 😎
+---
 
-#### Medium Stories:
-- [Uploading files to AWS S3 bucket with presigned URLs in Flutter & Dart](https://medium.com/@suatozkaya/uploading-files-to-aws-s3-bucket-with-presigned-urls-in-flutter-dart-fd9ffcf82a74)
-- [Change the default AppBar Buttons for the whole app](https://medium.com/@suatozkaya/change-the-default-appbar-buttons-for-the-whole-app-f9b5ff3773f7)
-- [Dart: Generative Constructors](https://medium.com/@suatozkaya/69c5b9db5230)
-- [Dart: Factory Constructors](https://medium.com/@suatozkaya/dart-constructors-101-3bf36339ea0)
-- [Flutter: How to Get Anything From Dart Enums](https://medium.com/@suatozkaya/how-to-get-anything-from-dart-enums-ad53734325ca)
-- [Flutter & GetX: Basic Authentication Flow](https://medium.com/@suatozkaya/flutter-getx-basic-authentication-flow-de3d0313d5ae)
-- [Flutter: The Advanced Layout Rule Even Beginners Must Know - Turkish translation](https://medium.com/@suatozkaya/flutter-herkesin-bilmesi-gereken-temel-layout-kurallar%C4%B1-3395762b518e)
+#### 🎥 Latest on YouTube (🇹🇷)
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+➡️ [All videos](https://www.youtube.com/@suat.ozkaya)
 
-#### 📚 📖 👉🏽 [What I'm reading](https://ozkayas.notion.site/What-I-read-in-2022-6aefc5aa06a24c10b25403edf6cafa02) 
+#### 🚀 What I'm building
+- **[KensAI](https://kensai.study)**: AI-powered JLPT / Japanese study app, live on the App Store and Google Play.
+- **BTK Akademi course**: my AI engineering course, *coming soon*.
 
-<!---
-  - [ Reading List ](https://ozkayas.notion.site/What-I-read-in-2022-6aefc5aa06a24c10b25403edf6cafa02)
+#### 🧰 Open-source agent skills
+Works with Claude Code, Codex and Antigravity.
+| Skill | What it does |
+|---|---|
+| [agentic-repo-lint](https://github.com/ozkayas/agentic-repo-lint) | Finds unused skills, duplicate MCP servers, contradicting instructions and stale paths. Reports only. |
+| [llm-wiki-keeper](https://github.com/ozkayas/llm-wiki-keeper) | Builds, queries and lints a wiki that an LLM maintains. |
+| [hermes-vps-setup-skill](https://github.com/ozkayas/hermes-vps-setup-skill) | Guided, secure Hermes Agent deployment on a Debian VPS. |
+| [mac-cleanup](https://github.com/ozkayas/mac-cleanup) | Scans your Mac, lets you tick what to remove, cleans only that. |
 
-  - [The Shining](https://www.goodreads.com/book/show/11588.The_Shining)  
-  - [The Memoirs of Sherlock Holmes](https://www.goodreads.com/book/show/194373.The_Memoirs_of_Sherlock_Holmes)
-  - [Status Anxiety](https://www.goodreads.com/book/show/23425.Status_Anxiety)
-  - [The Adventures of Sherlock Holmes](https://www.goodreads.com/book/show/3590.The_Adventures_of_Sherlock_Holmes)
-  - [The Sign of Four](https://www.goodreads.com/book/show/608474.The_Sign_of_Four)
-  - [A Study in Scarlet](https://www.goodreads.com/book/show/102868.A_Study_in_Scarlet)
-  - [I, Robot, Asimov](https://www.goodreads.com/book/show/41804.I_Robot)
-  - [Robots and Empire, Asimov](https://www.goodreads.com/book/show/76688.Robots_and_Empire)
-  - [The Robots of Dawn, Asimov](https://www.amazon.com/gp/product/B0024NP57Y)
-  - [Galiz Kahraman](https://1000kitap.com/kitap/galiz-kahraman--15325)
-  - [Tiamat](https://1000kitap.com/kitap/tiamat--325017)
-  - [The Naked Sun, Asimov](https://www.amazon.com/gp/product/B004JHYRDQ)
-  - [The Caves of Steel, Asimov](https://www.amazon.com/Caves-Steel-Robot-Book-ebook/dp/B004JHYRAO/ref=sr_1_1?keywords=the+caves+of+steel&qid=1651603314&sprefix=the+caves+of%2Caps%2C297&sr=8-1)
-  - [Death's End](https://www.goodreads.com/book/show/25451264-death-s-end)
-  - [The Dark Forest](https://www.goodreads.com/book/show/23168817-the-dark-forest)
-  - [The Three-Body Problem](http://www.ithaki.com.tr/urun/uc-cisim-problemi/)
-  - [Dune #6: Chapterhouse Dune](https://1000kitap.com/kitap/dune-rahibeler-meclisi--254473)
-  - [Dune #5: Heretics of Dune](https://1000kitap.com/kitap/dune-sapkinlari--244146)
-  - [Suskunlar](https://1000kitap.com/kitap/suskunlar--1035)
-  - [Dune #4: God of Emperor of Dune](http://www.ithaki.com.tr/urun/dune-tanri-imparatoru/)
-  
+#### 💼 Background
+- 5+ years of Flutter and native mobile development. Before that, 13 years as an industrial engineer (PMP®).
+- **Turkish Airlines**: offline-first Flutter apps for 35,000+ crew, 7,500+ technical staff and 8,000+ pilots.
+- **Bosopt (USA)**: driver app, fleet dashboard and an AWS serverless backend.
+- Stack: Flutter · Dart · Swift · Kotlin · TypeScript · Python · AWS · Firebase
 
+#### 🤝 Work with me
+Open to **sponsorships**, **consulting** and **mobile/AI product work**.
+📩 suatozkaya@gmail.com
 
+<details>
+<summary>📚 Reading & training log</summary>
 
+- [Matt Pocock: AI Coding Crash Course](https://www.aihero.dev/) ✅ 2026
+- [Microsoft Learn: AI Agents for Beginners](https://learn.microsoft.com/en-us/shows/ai-agents-for-beginners/what-are-ai-agents) ✅ 2025
+- [AWS Solutions Architect](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/) ⏳ 80%
+- [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) ✅ 2024
+- [Street Coder](https://www.amazon.com/Street-Coder-rules-break-them/dp/1617298379) ✅ 2023
+- [Real World Flutter](https://www.kodeco.com/books/real-world-flutter-by-tutorials) ✅
+- [Algorithms, Princeton Part I](https://www.coursera.org/learn/algorithms-part1) ✅ 2022
+- Head First OOA&D · Head First Design Patterns · Pragmatic Programmer ✅ 2022
+- Git / Flutter / Dart Apprentice (raywenderlich) ✅ 2021–2022
+- [CS50](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x) ✅
 
-
-
-
-
-
-<!---
-ozkayas/ozkayas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-
---->
+Writing: [Medium](https://medium.com/@suatozkaya) · Practice: [LeetCode](https://leetcode.com/suatozkaya/) · [Stack Overflow](https://stackoverflow.com/users/14269222/suat-%c3%96zkaya)
+</details>

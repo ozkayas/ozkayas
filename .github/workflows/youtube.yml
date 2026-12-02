@@ -1,0 +1,19 @@
+name: Latest YouTube videos
+on:
+  schedule:
+    - cron: "0 6 * * *" # every day 06:00 UTC
+  workflow_dispatch: # run by hand from the Actions tab
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCU0XSqz_hWLJbmlr7kCmvAg"
+          comment_tag_name: "YOUTUBE"
+          max_post_count: 5
+          template: "- [$title]($url)$newline"
+          commit_message: "Update latest YouTube videos"
