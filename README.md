@@ -12,11 +12,11 @@ I build products with AI agents and show how it's done — *engineering with AI,
 
 #### 🎥 Latest on YouTube (🇹🇷)
 <!-- YOUTUBE:START -->
+- [Bilgisayarım, sunucum ve telefonum: tek ajan ekibi](https://www.youtube.com/watch?v=GN7pPuubZJU)
 - [Büyük dil modeli nedir? | Beyaz Yakalının Yapay Zekâ Rehberi #1](https://www.youtube.com/watch?v=Lbor7aUiBJA)
 - [Herdr'ın masaüstü uygulaması: terminalden farkı ne?](https://www.youtube.com/watch?v=Sfsskk8fdkc)
 - [Reponuzda biriken çöpü bulan açık kaynak bir yetenek](https://www.youtube.com/watch?v=mgpoNecpru0)
-- [UGC reklamla para kazanılır mı? Gerçek rakamlar](https://www.youtube.com/watch?v=BySOzEN0UhU)
-- [Beğendiğin dizaynı markana taşı, kodunu Claude yazsın](https://www.youtube.com/watch?v=c-CMTOiZUFo)<!-- YOUTUBE:END -->
+- [UGC reklamla para kazanılır mı? Gerçek rakamlar](https://www.youtube.com/watch?v=BySOzEN0UhU)<!-- YOUTUBE:END -->
 ➡️ [All videos](https://www.youtube.com/@suat.ozkaya)
 
 #### 🚀 What I'm building
