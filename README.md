@@ -12,11 +12,11 @@ I build products with AI agents and show how it's done — *engineering with AI,
 
 #### 🎥 Latest on YouTube (🇹🇷)
 <!-- YOUTUBE:START -->
+- [Gemini Helium gerçek görev kıyaslaması: token, maliyet, kod kalitesi](https://www.youtube.com/watch?v=Nivh6ykvSiQ)
 - [OpenAI Skydive'ın açık kaynak alternatifi gerçekten çalışıyor mu?](https://www.youtube.com/watch?v=zfOIY7S3rJc)
 - [Kelime tahmin eden bir model sizi nasıl işsiz bırakır? | Beyaz Yakalının Yapay Zekâ Rehberi #2](https://www.youtube.com/watch?v=UOMLkVu_IUw)
 - [Claude'da başkasının yaptığı uygulama nasıl senin olur?](https://www.youtube.com/watch?v=J8E8MhagfJE)
-- [Telefonda internetsiz çalışan model: Gemma 4 tek tuşla kuruluyor](https://www.youtube.com/watch?v=3vBad37u934)
-- [Bilgisayarım, sunucum ve telefonum: tek ajan ekibi](https://www.youtube.com/watch?v=GN7pPuubZJU)<!-- YOUTUBE:END -->
+- [Telefonda internetsiz çalışan model: Gemma 4 tek tuşla kuruluyor](https://www.youtube.com/watch?v=3vBad37u934)<!-- YOUTUBE:END -->
 ➡️ [All videos](https://www.youtube.com/@suat.ozkaya)
 
 #### 🚀 What I'm building
