@@ -12,11 +12,11 @@ I build products with AI agents and show how it's done — *engineering with AI,
 
 #### 🎥 Latest on YouTube (🇹🇷)
 <!-- YOUTUBE:START -->
+- [Sıfırdan AI ile Kodlama #8: Uygulama çalışıyor ama kodu sağlam mı?](https://www.youtube.com/watch?v=VDprEq6NTD0)
 - [Sıfırdan AI ile Kodlama #7: Ajan "bitti" dedi, peki gerçekten bitti mi?](https://www.youtube.com/watch?v=5cgAlBZ4-sQ)
 - [Sıfırdan AI ile Kodlama #6: Üç ajan aynı projede nasıl çakışmadan çalışır?](https://www.youtube.com/watch?v=XhZOIV9luNY)
 - [Sıfırdan AI ile Kodlama #5: 11 işi ajana hangi sırayla vermeli?](https://www.youtube.com/watch?v=mFJztE_QgRc)
-- [Sıfırdan AI ile Kodlama #4: Ajanlara iş vermeden önce projeyi böyle bölüyorum](https://www.youtube.com/watch?v=IxWz1cbA76c)
-- [Sıfırdan AI ile Kodlama #3: Dört tasarımdan hangisini seçerdiniz?](https://www.youtube.com/watch?v=m9iurUCiVto)<!-- YOUTUBE:END -->
+- [Sıfırdan AI ile Kodlama #4: Ajanlara iş vermeden önce projeyi böyle bölüyorum](https://www.youtube.com/watch?v=IxWz1cbA76c)<!-- YOUTUBE:END -->
 ➡️ [All videos](https://www.youtube.com/@suat.ozkaya)
 
 #### 🚀 What I'm building
